@@ -12,7 +12,7 @@ provider "aws" {
 }
 terraform {
   backend "s3" {
-    bucket       = "my-eks-tfstate-306215068984"
+    bucket       = "my-eks-tfstate-295129427067"
     key          = "eks/terraform.tfstate"
     region       = "us-east-1"
     use_lockfile = true
