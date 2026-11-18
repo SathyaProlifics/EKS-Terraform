@@ -10,6 +10,14 @@ terraform {
 provider "aws" {
   region = "us-east-1"
 }
+terraform {
+  backend "s3" {
+    bucket       = "my-eks-tfstate-306215068984"
+    key          = "eks/terraform.tfstate"
+    region       = "us-east-1"
+    use_lockfile = true
+  }
+}
 
 ############################
 # VARIABLES
