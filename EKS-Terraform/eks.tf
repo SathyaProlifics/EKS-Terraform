@@ -12,7 +12,7 @@ provider "aws" {
 }
 terraform {
   backend "s3" {
-    bucket       = "my-eks-tfstate-295129427067"
+    bucket       = "my-eks-tfstate-238407200431"
     key          = "eks/terraform.tfstate"
     region       = "us-east-1"
     use_lockfile = true
@@ -304,7 +304,7 @@ resource "aws_eks_node_group" "node_group" {
 
 
 resource "aws_instance" "eks" {
-    ami           = "ami-00f43ee0e98d52529"
+    ami           = "ami-000d209a4fc9822c4"
     instance_type = "t2.medium"
     subnet_id     = aws_subnet.public1.id
     vpc_security_group_ids = [aws_security_group.allow_all.id]
